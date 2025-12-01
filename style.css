@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+ 
+/* Inputs and button */
+select,
+input,
+button {
+  margin: 5px;
+  padding: 4px 6px;
+  font-size: 14px;
+}
+ 
+/* Error message */
+#error {
+  color: red;
+  margin-top: 10px;
+}
+ 
+/* Result table */
+table {
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 12px;
+}
+ 
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+}
+ 
+th {
+  background-color: #f2f2f2;
+}
+ 

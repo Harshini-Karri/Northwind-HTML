@@ -1,0 +1,6 @@
+applications:
+  - name: nortwind-HTML
+    memory: 64M
+    buildpacks:
+      - staticfile_buildpack
+    path: .
